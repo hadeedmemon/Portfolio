@@ -1,0 +1,360 @@
+/* --- 1. Global Reset & Setup --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #1a1a1a; /* Dark text for contrast */
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* --- 2. Navigation Bar (Navbar) --- */
+.navbar {
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    background-color: #ffffff;
+    z-index: 1000;
+    border-bottom: 1px solid #eee; 
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #007bff; /* Blue color for the logo/name */
+}
+
+.nav-links a {
+    margin-left: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #555;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #000;
+}
+
+/* --- 3. Hero Section Styling --- */
+.hero-section {
+    padding: 100px 0 50px;
+    min-height: 80vh;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.text-side {
+    flex: 1;
+}
+
+.main-headline {
+    font-size: 50px; 
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.sub-headline {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+/* --- CTA Buttons --- */
+.cta-buttons {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-primary {
+    background-color: #cc2936; /* Red color matching the image */
+    color: white;
+    border: 2px solid #cc2936;
+}
+
+.btn-primary:hover {
+    background-color: #a31f28;
+}
+
+.btn-secondary {
+    background: none;
+    color: #1a1a1a;
+    border: none;
+    font-size: 16px;
+}
+
+.btn-secondary:hover {
+    color: #cc2936;
+}
+
+/* --- Image Side --- */
+.image-side {
+    flex: 0 0 400px; 
+    height: 550px;
+    overflow: hidden;
+    border-radius: 8px; 
+}
+
+.profile-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* --- 4. Services Section Styling (New) --- */
+
+.services-wrapper {
+    padding: 80px 0;
+    background-color: #f9f9f9; /* Light background for separation */
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Two-column layout */
+    gap: 40px;
+    border: 1px solid #f0f0f0; 
+    border-radius: 8px;
+    padding: 30px;
+    background-color: #ffffff; /* White box inside the wrapper */
+}
+
+.welcome-box h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.store-image-placeholder {
+    margin: 20px 0 30px 0;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.store-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.service-intro-text {
+    margin-bottom: 15px;
+    color: #555;
+    font-size: 16px;
+}
+
+/* Right Side: Services List Box */
+.services-box {
+    padding-left: 20px;
+}
+
+.services-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid #007bff; /* Blue line under the title */
+    display: inline-block;
+    color: #1a1a1a;
+}
+
+.service-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    background-color: #f5fafd; /* Light blue background for service items */
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #333;
+    transition: background-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+
+.service-item .icon {
+    margin-right: 15px;
+    font-size: 18px;
+}
+
+/* --- HOVER EFFECT for Services --- */
+.service-item:hover {
+    background-color: #e0effc; /* Slightly darker blue on hover */
+    color: #000;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08); /* Subtle shadow on hover */
+    transform: translateY(-2px); /* Slight lift for visual effect */
+}
+
+
+/* --- 5. About Me Section --- */
+.about-section {
+    padding: 50px 0;
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #eee;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.about-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.skills-list h2 {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 15px;
+}
+
+.main-skills {
+    list-style: none;
+    font-size: 18px;
+    color: #333;
+}
+
+.main-skills li {
+    padding: 5px 0;
+    position: relative;
+    padding-left: 20px;
+}
+.main-skills li::before {
+    content: "•"; /* Custom bullet point */
+    position: absolute;
+    left: 0;
+    color: #007bff;
+    font-weight: bold;
+}
+
+.initials-logo {
+    font-size: 60px;
+    font-weight: 800;
+    color: white;
+    background-color: #007bff; /* Blue circle for the initials */
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.detailed-bio {
+    font-size: 16px;
+    color: #555;
+}
+
+/* --- 6. Contact Section (Footer) --- */
+.contact-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: #eef2f6;
+}
+
+.contact-section h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* --- 7. Media Queries (Responsiveness) --- */
+@media (max-width: 992px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .image-side {
+        order: -1; 
+        margin-bottom: 30px;
+    }
+
+    .main-headline {
+        font-size: 40px;
+    }
+
+    .cta-buttons {
+        justify-content: center;
+    }
+    
+    .about-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+    
+    .initials-logo {
+        order: -1;
+    }
+}
+
+@media (max-width: 768px) {
+    .services-grid {
+        grid-template-columns: 1fr; /* Single column layout on mobile */
+        padding: 15px;
+    }
+    .services-box {
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar .container {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .nav-links a {
+        margin: 0 10px;
+    }
+    .image-side {
+        flex: 0 0 100%;
+        height: 400px;
+    }
+}
